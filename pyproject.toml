@@ -1,0 +1,11 @@
+[project]
+name = "py-end"
+version = "0.1.0"
+description = "Uma simples interfaçe gráfica para utilizar um chat ollma"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.4.1",
+    "ollama>=0.6.1",
+    "streamlit>=1.53.0",
+]
